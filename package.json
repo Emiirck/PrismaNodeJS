@@ -1,0 +1,22 @@
+{
+  "name": "node-prisma-tareas",
+  "version": "1.0.0",
+  "description": "API de Tareas con NodeJS, Express y Prisma (MySQL)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.18.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "prisma": "^5.18.0"
+  }
+}
